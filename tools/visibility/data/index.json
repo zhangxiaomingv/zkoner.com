@@ -84,6 +84,11 @@
       "date": "2026-11-30",
       "passRate": 0,
       "checked": 0
+    },
+    {
+      "date": "2026-12-07",
+      "passRate": 0,
+      "checked": 0
     }
   ]
 }
