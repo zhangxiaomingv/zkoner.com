@@ -1,0 +1,23 @@
+[
+  {
+    "id": "github",
+    "label": "GitHub 仓库 README",
+    "status": "error",
+    "hitKeywords": [],
+    "note": "GitHub API 403"
+  },
+  {
+    "id": "weibo",
+    "label": "微博主页",
+    "status": "pending",
+    "hitKeywords": [],
+    "note": "账号未建立（P1），建立后把真实主页 URL 填入 config.ts 与 src/content/site.ts"
+  },
+  {
+    "id": "zhihu",
+    "label": "知乎",
+    "status": "pending",
+    "hitKeywords": [],
+    "note": "账号未建立（P0），建立后把真实主页 URL 填入 config.ts 与 src/content/site.ts"
+  }
+]
